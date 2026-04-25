@@ -1,1 +1,1 @@
-# tech-resource-hub
+# resource-hub
